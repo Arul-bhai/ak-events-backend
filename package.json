@@ -1,0 +1,16 @@
+{
+  "name": "ak-events-backend",
+  "version": "1.0.0",
+  "description": "AK Events API — Vercel Serverless",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.7",
+    "uuid": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
